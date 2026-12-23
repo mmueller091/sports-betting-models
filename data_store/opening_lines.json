@@ -5537,6 +5537,138 @@
           "under": 6.5
         }
       }
+    },
+    "Tampa Bay Lightning@Florida Panthers": {
+      "recorded_at": "2026-12-23T02:38:43.850065",
+      "moneyline_away": 107,
+      "moneyline_home": -127,
+      "consensus_total": 5.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 5.5,
+          "under": 5.5
+        }
+      }
+    },
+    "New York Islanders@Boston Bruins": {
+      "recorded_at": "2026-12-23T02:38:43.850084",
+      "moneyline_away": 104,
+      "moneyline_home": -124,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "New Jersey Devils@Buffalo Sabres": {
+      "recorded_at": "2026-12-23T02:38:43.850093",
+      "moneyline_away": -148,
+      "moneyline_home": 123,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Pittsburgh Penguins@Carolina Hurricanes": {
+      "recorded_at": "2026-12-23T02:38:43.850098",
+      "moneyline_away": 265,
+      "moneyline_home": -335,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Detroit Red Wings@Nashville Predators": {
+      "recorded_at": "2026-12-23T02:38:43.850104",
+      "moneyline_away": 104,
+      "moneyline_home": -124,
+      "consensus_total": 5.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 5.5,
+          "under": 5.5
+        }
+      }
+    },
+    "Winnipeg Jets@Minnesota Wild": {
+      "recorded_at": "2026-12-23T02:38:43.850109",
+      "moneyline_away": 165,
+      "moneyline_home": -200,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Toronto Maple Leafs@Montr\u00e9al Canadiens": {
+      "recorded_at": "2026-12-23T02:38:43.850114",
+      "moneyline_away": 138,
+      "moneyline_home": -165,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Columbus Blue Jackets@Washington Capitals": {
+      "recorded_at": "2026-12-23T02:38:43.850120",
+      "moneyline_away": 165,
+      "moneyline_home": -200,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Vancouver Canucks@Calgary Flames": {
+      "recorded_at": "2026-12-23T02:38:43.850124",
+      "moneyline_away": 133,
+      "moneyline_home": -159,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Utah Mammoth@Los Angeles Kings": {
+      "recorded_at": "2026-12-23T02:38:43.850128",
+      "moneyline_away": -108,
+      "moneyline_home": -110,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Vegas Golden Knights@San Jose Sharks": {
+      "recorded_at": "2026-12-23T02:38:43.850132",
+      "moneyline_away": -159,
+      "moneyline_home": 133,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
     }
   }
 }

@@ -1,425 +1,4 @@
 {
-  "2026-12-23": {
-    "New Jersey Devils@New York Rangers": {
-      "recorded_at": "2026-12-23T10:30:48.495804",
-      "moneyline_away": 1100,
-      "moneyline_home": -714,
-      "consensus_total": 5.5,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 5.5,
-          "under": 5.5
-        },
-        "betmgm": {
-          "over": 5.5,
-          "under": 5.5
-        },
-        "bovada": {
-          "over": 5.5,
-          "under": 5.5
-        }
-      }
-    },
-    "Boston Bruins@New York Islanders": {
-      "recorded_at": "2026-12-23T10:30:48.495822",
-      "moneyline_away": 3300,
-      "moneyline_home": -10000,
-      "consensus_total": 7.1,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 7.5,
-          "under": 7.5
-        },
-        "draftkings": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betmgm": {
-          "over": 7.5,
-          "under": 7.5
-        },
-        "bovada": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "mybookieag": {
-          "over": 7.5,
-          "under": 7.5
-        }
-      }
-    },
-    "Toronto Maple Leafs@Detroit Red Wings": {
-      "recorded_at": "2026-12-23T10:30:48.495831",
-      "moneyline_away": 3300,
-      "moneyline_home": -2000,
-      "consensus_total": 7.2,
-      "totals_by_book": {
-        "betmgm": {
-          "over": 8.5,
-          "under": 8.5
-        },
-        "bovada": {
-          "over": 7.5,
-          "under": 7.5
-        },
-        "mybookieag": {
-          "over": 5.5,
-          "under": 5.5
-        }
-      }
-    },
-    "Buffalo Sabres@Pittsburgh Penguins": {
-      "recorded_at": "2026-12-23T10:30:48.495840",
-      "moneyline_away": -714,
-      "moneyline_home": 4000,
-      "consensus_total": 7.5,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 7.5,
-          "under": 7.5
-        },
-        "betmgm": {
-          "over": 7.5,
-          "under": 7.5
-        },
-        "bovada": {
-          "over": 7.5,
-          "under": 7.5
-        }
-      }
-    },
-    "Montr\u00e9al Canadiens@Columbus Blue Jackets": {
-      "recorded_at": "2026-12-23T10:30:48.495848",
-      "moneyline_away": -120,
-      "moneyline_home": 100,
-      "consensus_total": null,
-      "totals_by_book": {}
-    },
-    "St Louis Blues@Tampa Bay Lightning": {
-      "recorded_at": "2026-12-23T10:30:48.495854",
-      "moneyline_away": -500,
-      "moneyline_home": 675,
-      "consensus_total": 1.8,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 1.5,
-          "under": 1.5
-        },
-        "betmgm": {
-          "over": 1.5,
-          "under": 1.5
-        },
-        "bovada": {
-          "over": 1.5,
-          "under": 1.5
-        },
-        "mybookieag": {
-          "over": 2.5,
-          "under": 2.5
-        }
-      }
-    },
-    "Los Angeles Kings@Minnesota Wild": {
-      "recorded_at": "2026-12-23T10:30:48.495866",
-      "moneyline_away": -833,
-      "moneyline_home": 800,
-      "consensus_total": 12.5,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 12.5,
-          "under": 12.5
-        },
-        "draftkings": {
-          "over": 12.5,
-          "under": 12.5
-        },
-        "betmgm": {
-          "over": 12.5,
-          "under": 12.5
-        },
-        "bovada": {
-          "over": 12.5,
-          "under": 12.5
-        },
-        "mybookieag": {
-          "over": 12.5,
-          "under": 12.5
-        }
-      }
-    },
-    "Winnipeg Jets@Nashville Predators": {
-      "recorded_at": "2026-12-23T10:30:48.495874",
-      "moneyline_away": -222,
-      "moneyline_home": 520,
-      "consensus_total": 4.7,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 4.5,
-          "under": 4.5
-        },
-        "draftkings": {
-          "over": 5.5,
-          "under": 5.5
-        },
-        "betmgm": {
-          "over": 5.5,
-          "under": 5.5
-        },
-        "bovada": {
-          "over": 4.5,
-          "under": 4.5
-        },
-        "mybookieag": {
-          "over": 3.5,
-          "under": 3.5
-        }
-      }
-    },
-    "Calgary Flames@Dallas Stars": {
-      "recorded_at": "2026-12-23T10:30:48.495880",
-      "moneyline_away": 1100,
-      "moneyline_home": -1850,
-      "consensus_total": 6.3,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "draftkings": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betmgm": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "bovada": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "mybookieag": {
-          "over": 5.5,
-          "under": 5.5
-        }
-      }
-    },
-    "Vegas Golden Knights@Anaheim Ducks": {
-      "recorded_at": "2026-12-23T10:30:48.495887",
-      "moneyline_away": -110,
-      "moneyline_home": 100,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "draftkings": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betmgm": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "bovada": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "mybookieag": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "lowvig": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betonlineag": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betus": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "San Jose Sharks@Seattle Kraken": {
-      "recorded_at": "2026-12-23T10:30:48.495899",
-      "moneyline_away": -115,
-      "moneyline_home": 106,
-      "consensus_total": 6.6,
-      "totals_by_book": {
-        "fanduel": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betonlineag": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "lowvig": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "draftkings": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betmgm": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "betus": {
-          "over": 6.5,
-          "under": 6.5
-        },
-        "bovada": {
-          "over": 7.0,
-          "under": 7.0
-        },
-        "mybookieag": {
-          "over": 7.0,
-          "under": 7.0
-        }
-      }
-    },
-    "Tampa Bay Lightning@Florida Panthers": {
-      "recorded_at": "2026-12-23T10:30:48.495908",
-      "moneyline_away": 107,
-      "moneyline_home": -127,
-      "consensus_total": 5.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 5.5,
-          "under": 5.5
-        }
-      }
-    },
-    "New York Islanders@Boston Bruins": {
-      "recorded_at": "2026-12-23T10:30:48.495913",
-      "moneyline_away": 104,
-      "moneyline_home": -124,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "New Jersey Devils@Buffalo Sabres": {
-      "recorded_at": "2026-12-23T10:30:48.495918",
-      "moneyline_away": -148,
-      "moneyline_home": 123,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Pittsburgh Penguins@Carolina Hurricanes": {
-      "recorded_at": "2026-12-23T10:30:48.495923",
-      "moneyline_away": 265,
-      "moneyline_home": -335,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Detroit Red Wings@Nashville Predators": {
-      "recorded_at": "2026-12-23T10:30:48.495929",
-      "moneyline_away": 104,
-      "moneyline_home": -124,
-      "consensus_total": 5.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 5.5,
-          "under": 5.5
-        }
-      }
-    },
-    "Winnipeg Jets@Minnesota Wild": {
-      "recorded_at": "2026-12-23T10:30:48.495934",
-      "moneyline_away": 165,
-      "moneyline_home": -200,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Toronto Maple Leafs@Montr\u00e9al Canadiens": {
-      "recorded_at": "2026-12-23T10:30:48.495939",
-      "moneyline_away": 138,
-      "moneyline_home": -165,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Columbus Blue Jackets@Washington Capitals": {
-      "recorded_at": "2026-12-23T10:30:48.495945",
-      "moneyline_away": 165,
-      "moneyline_home": -200,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Vancouver Canucks@Calgary Flames": {
-      "recorded_at": "2026-12-23T10:30:48.495950",
-      "moneyline_away": 133,
-      "moneyline_home": -159,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Utah Mammoth@Los Angeles Kings": {
-      "recorded_at": "2026-12-23T10:30:48.495955",
-      "moneyline_away": -108,
-      "moneyline_home": -110,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    },
-    "Vegas Golden Knights@San Jose Sharks": {
-      "recorded_at": "2026-12-23T10:30:48.495961",
-      "moneyline_away": -159,
-      "moneyline_home": 133,
-      "consensus_total": 6.5,
-      "totals_by_book": {
-        "betrivers": {
-          "over": 6.5,
-          "under": 6.5
-        }
-      }
-    }
-  },
   "2026-12-24": {
     "Tampa Bay Lightning@Florida Panthers": {
       "recorded_at": "2026-12-24T11:45:11.051589",
@@ -5078,6 +4657,360 @@
         "betus": {
           "over": 6.5,
           "under": 6.5
+        }
+      }
+    }
+  },
+  "2026-12-31": {
+    "Carolina Hurricanes@Detroit Red Wings": {
+      "recorded_at": "2026-12-31T06:55:57.897597",
+      "moneyline_away": -255,
+      "moneyline_home": 236,
+      "consensus_total": 6.2,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betonlineag": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betmgm": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betus": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "mybookieag": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "bovada": {
+          "over": 6.0,
+          "under": 6.0
+        }
+      }
+    },
+    "Washington Capitals@Columbus Blue Jackets": {
+      "recorded_at": "2026-12-31T06:55:57.897626",
+      "moneyline_away": -111,
+      "moneyline_home": 100,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betonlineag": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betus": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betmgm": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "mybookieag": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "bovada": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Montr\u00e9al Canadiens@Tampa Bay Lightning": {
+      "recorded_at": "2026-12-31T06:55:57.897639",
+      "moneyline_away": -103,
+      "moneyline_home": -107,
+      "consensus_total": 5.5,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "lowvig": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betonlineag": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betus": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betrivers": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betmgm": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "fanduel": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "mybookieag": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "bovada": {
+          "over": 5.5,
+          "under": 5.5
+        }
+      }
+    },
+    "Pittsburgh Penguins@Ottawa Senators": {
+      "recorded_at": "2026-12-31T06:55:57.897651",
+      "moneyline_away": 181,
+      "moneyline_home": -204,
+      "consensus_total": 6.2,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betonlineag": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betmgm": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betus": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "mybookieag": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "bovada": {
+          "over": 6.0,
+          "under": 6.0
+        }
+      }
+    },
+    "St Louis Blues@Vegas Golden Knights": {
+      "recorded_at": "2026-12-31T06:55:57.897659",
+      "moneyline_away": 138,
+      "moneyline_home": -150,
+      "consensus_total": 6.5,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betonlineag": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betus": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betmgm": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "mybookieag": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "bovada": {
+          "over": 6.5,
+          "under": 6.5
+        }
+      }
+    },
+    "Colorado Avalanche@Utah Mammoth": {
+      "recorded_at": "2026-12-31T06:55:57.897667",
+      "moneyline_away": -127,
+      "moneyline_home": 116,
+      "consensus_total": 6.3,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betonlineag": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betus": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betmgm": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "bovada": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "mybookieag": {
+          "over": 6.0,
+          "under": 6.0
+        }
+      }
+    },
+    "Winnipeg Jets@Calgary Flames": {
+      "recorded_at": "2026-12-31T06:55:57.897675",
+      "moneyline_away": -134,
+      "moneyline_home": 123,
+      "consensus_total": 6.2,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "lowvig": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betonlineag": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betus": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "betrivers": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "betmgm": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "fanduel": {
+          "over": 6.5,
+          "under": 6.5
+        },
+        "bovada": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "mybookieag": {
+          "over": 6.0,
+          "under": 6.0
+        }
+      }
+    },
+    "New York Rangers@Dallas Stars": {
+      "recorded_at": "2026-12-31T06:55:57.897685",
+      "moneyline_away": 136,
+      "moneyline_home": -154,
+      "consensus_total": 5.6,
+      "totals_by_book": {
+        "draftkings": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "lowvig": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betonlineag": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betus": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betrivers": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "betmgm": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "fanduel": {
+          "over": 5.5,
+          "under": 5.5
+        },
+        "bovada": {
+          "over": 6.0,
+          "under": 6.0
+        },
+        "mybookieag": {
+          "over": 5.5,
+          "under": 5.5
         }
       }
     }
